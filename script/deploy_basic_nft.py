@@ -1,5 +1,7 @@
 from src import basic_nft
 
+import utils.transport
+import utils.session
 PUG_URI = "QmW16U98JrY9HBY36rQtUuUtDnm6LdEeNdAAggmrx3thMa"
 
 def deploy_basic_nft():
